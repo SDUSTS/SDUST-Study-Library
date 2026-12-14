@@ -2,11 +2,11 @@
 
 本仓库的内容包括山东科技大学的各类课程复习资料、笔记、优秀作业代码。本仓库为非营利、永久免费的开源项目。
 
-[![Stars](https://img.shields.io/github/stars/SuZhangs/SDUST-Study-Library.svg)](https://github.com/SuZhangs/SDUST-Study-Library/stargazers)
-[![Forks](https://img.shields.io/github/forks/SuZhangs/SDUST-Study-Library.svg)](https://github.com/SuZhangs/SDUST-Study-Library/members)
-![GitHub repo size](https://img.shields.io/github/repo-size/SuZhangs/SDUST-Study-Library.svg)
-[![Issues](https://img.shields.io/github/issues/SuZhangs/SDUST-Study-Library.svg)]()
-![GitHub pull requests](https://img.shields.io/github/issues-pr/SuZhangs/SDUST-Study-Library.svg)
+[![Stars](https://img.shields.io/github/stars/SDUSTS/SDUST-Study-Library.svg)](https://github.com/SDUSTS/SDUST-Study-Library/stargazers)
+[![Forks](https://img.shields.io/github/forks/SDUSTS/SDUST-Study-Library.svg)](https://github.com/SDUSTS/SDUST-Study-Library/forks)
+![GitHub repo size](https://img.shields.io/github/repo-size/SDUSTS/SDUST-Study-Library.svg)
+[![Issues](https://img.shields.io/github/issues/SDUSTS/SDUST-Study-Library.svg)](https://github.com/SDUSTS/SDUST-Study-Library/issues)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/SDUSTS/SDUST-Study-Library.svg)
 
 ## 简单介绍
 
@@ -14,33 +14,33 @@
 
 ## 使用方法
 
-[**使用指南**](https://github.com/SuZhangs/SDUST-Study-Library/blob/main/assest/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md) 中介绍了多种仓库使用方法，包括：浏览器搜索、文件查找、资源下载、仓库 Clone、提交 Issue 等。
+[**使用指南**](https://github.com/SDUSTS/SDUST-Study-Library/blob/main/assest/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md) 中介绍了多种仓库使用方法，包括：浏览器搜索、文件查找、资源下载、仓库 Clone、提交 Issue 等。
 
-[**github指南**](https://github.com/SuZhangs/SDUST-Study-Library/blob/main/assest/github%E6%8C%87%E5%8D%97.md)中介绍了github的注册和基本使用方法。
+[**github指南**](https://github.com/SDUSTS/SDUST-Study-Library/blob/main/assest/github%E6%8C%87%E5%8D%97.md)中介绍了github的注册和基本使用方法。
 
 ## 学习工具
 
 [**题库**](https://github.com/SDUSTS/SDUST-Study-Library/tree/main/%E9%A2%98%E5%BA%93)中包含了编程习题。推荐软件工程、信管、计科、通信、电气等专业相关参与。并鼓励大家在习题库里issue自己的问题，在Pull Requst 向大家推荐您不一样的或者更好的代码。
 
-[**学习工具**](https://github.com/SuZhangs/SDUST-Study-Library/tree/main/tool)中介绍了多种学校方法，包括:PPT制作、思维导图制作、笔记软件选择 等。
+[**学习工具**](https://github.com/SDUSTS/SDUST-Study-Library/tree/main/tool)中介绍了多种学校方法，包括:PPT制作、思维导图制作、笔记软件选择 等。
 
 ## 贡献方法
 
-[**贡献指南**](https://github.com/SuZhangs/SDUST-Study-Library/blob/main/assest/%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97.md) 中介绍了各种为仓库做出贡献的方法，包括：新增资源、完善资源、提出改进意见和加入项目组 等。
+[**贡献指南**](https://github.com/SDUSTS/SDUST-Study-Library/blob/main/assest/%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97.md) 中介绍了各种为仓库做出贡献的方法，包括：新增资源、完善资源、提出改进意见和加入项目组 等。
 
 
 ## 其余事项
 
-[**贡献者名单**](https://github.com/SuZhangs/SDUST-Study-Library/blob/main/assest/%E8%B4%A1%E7%8C%AE%E8%80%85%E5%90%8D%E5%8D%95.md) 中陈列了为本仓库做出贡献的人，感谢你们，:heart:
+[**贡献者名单**](https://github.com/SDUSTS/SDUST-Study-Library/blob/main/assest/%E8%B4%A1%E7%8C%AE%E8%80%85%E5%90%8D%E5%8D%95.md) 中陈列了为本仓库做出贡献的人，感谢你们，:heart:
 
-[**仓库协议**](https://github.com/SuZhangs/SDUST-Study-Library/blob/main/assest/%E4%BB%93%E5%BA%93%E5%8D%8F%E8%AE%AE.md) 中包含了分享资源的规定、版权声明、免责声明和侵权处理等相关问题。
+[**仓库协议**](https://github.com/SDUSTS/SDUST-Study-Library/blob/main/assest/%E4%BB%93%E5%BA%93%E5%8D%8F%E8%AE%AE.md) 中包含了分享资源的规定、版权声明、免责声明和侵权处理等相关问题。
 
 [**大学生共享资源库**](https://github.com/Knowledge-Sharers/College-Student-Resource-Library)中包含了大部分国内高校空开的资料。
 
 
 ### 联系方式
 
-如果您有任何问题，请通过电子邮件suzhangs@outlook.com 与我们联系。
+一般问题请在 [Issues](https://github.com/SDUSTS/SDUST-Study-Library/issues) 中提出。涉及隐私时，请先询问私下联系的方式，不要在公开页面上传个人资料。
 
 **所有资料仅供交流学习！ 希望大家能合理的利用这些资源！**
 (本库部分内容摘录自 [Xovee/uestc-course](https://github.com/Xovee/uestc-course)仓库）

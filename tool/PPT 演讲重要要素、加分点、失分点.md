@@ -39,7 +39,7 @@ PPT是艺术。不精美的文本是艺术杀手。
 举例详细见图：
 
 
-<img src="https://github.com/SuZhangs/SDUST-sdust-Study-Materials/blob/main/Data/IMG/c69c1b253e52886cd1e35a8101c83ef3.jpg?raw=true" width="50%" height="50%">
+<img src="https://github.com/SDUSTS/SDUST-Study-Library/blob/main/assest/img/c69c1b253e52886cd1e35a8101c83ef3.jpg?raw=true" width="50%" height="50%">
 
 
 
